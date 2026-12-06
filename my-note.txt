@@ -32,6 +32,7 @@ Note học NextJS. Chapter:
 .) run on the server, so you can keep expensive data fetches and logic on the server, only sending the result to the client
 .) query the database directly without an additional API layer
 8.
+- Trang dashboard của mình là dynamic rendering.
 - Static rendering: data fetching and rendering happens on the server at build time (when you deploy) or when revalidating data. Nhưng nó có rất nhiều lợi ích: nhanh tại load sẵn tại server mà, Reduced Server Load (user nào truy cập nó cũng lấy cached data), SEO (data cứng nên search engine dễ search).
 => Static rendering is useful for UI with no data or data that is shared across users, such as a static blog post or a product page. 
 - Dynamic rendering: content is rendered on the server for each user at request time (when the user visits the page). Lợi ích nhiều, ex: real time data.
